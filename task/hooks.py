@@ -242,3 +242,10 @@ app_license = "mit"
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
+fixtures = [
+    {"doctype": "Agency"},
+    {"doctype": "Custom Manufacturer"},
+    {"doctype": "Manufacturer Item"},
+    {"doctype": "Item", "filters": [["disabled", "=", 0]]},
+    {"doctype": "Agency Item"},
+]

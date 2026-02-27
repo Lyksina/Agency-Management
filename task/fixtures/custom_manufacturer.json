@@ -1,0 +1,29 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Custom Manufacturer",
+  "gln": "9501101530003",
+  "is_blocked": 0,
+  "manufacturer_name": "ABC Pharma Pvt Ltd",
+  "modified": "2026-02-26 16:09:33.826158",
+  "name": "bvakfnm1d9"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Custom Manufacturer",
+  "gln": "9501101530004",
+  "is_blocked": 1,
+  "manufacturer_name": "Zenith Healthcare",
+  "modified": "2026-02-26 16:09:55.046738",
+  "name": "c5u9tngh86"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Custom Manufacturer",
+  "gln": "9279267846383",
+  "is_blocked": 0,
+  "manufacturer_name": "Al Hayat Labs",
+  "modified": "2026-02-27 05:54:35.497359",
+  "name": "MAN-05-Al Hayat Labs"
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Agency Item",
+  "item_code": "Paracetamol 500 mg",
+  "lead_time_days": 5,
+  "min_order_qty": 100,
+  "modified": "2026-02-26 16:39:51.322145",
+  "name": "9u494ta0a7",
+  "parent": "AG-01-MediSupply Distributors",
+  "parentfield": "agency_item",
+  "parenttype": "Agency"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Agency Item",
+  "item_code": "Ibuprofen 400mg",
+  "lead_time_days": 4,
+  "min_order_qty": 150,
+  "modified": "2026-02-26 16:17:00.783882",
+  "name": "bkg8brktsq",
+  "parent": "AG-02-HealthSource Traders",
+  "parentfield": "agency_item",
+  "parenttype": "Agency"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Agency Item",
+  "item_code": "Amoxicillin 250 mg",
+  "lead_time_days": 7,
+  "min_order_qty": 200,
+  "modified": "2026-02-26 16:39:51.322145",
+  "name": "9u4q3pfbhn",
+  "parent": "AG-01-MediSupply Distributors",
+  "parentfield": "agency_item",
+  "parenttype": "Agency"
+ }
+]

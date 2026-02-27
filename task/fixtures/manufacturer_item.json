@@ -1,0 +1,42 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Manufacturer Item",
+  "gtin": "89236183",
+  "item_code": "Ibuprofen 400mg",
+  "manufacturer": "MAN-05-Al Hayat Labs",
+  "modified": "2026-02-27 05:55:42.156582",
+  "name": "MI-MAN-05-Al Hayat Labs-06",
+  "part_number": "Ibuprofen 400mg"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Manufacturer Item",
+  "gtin": "573910",
+  "item_code": "Paracetamol 500 mg",
+  "manufacturer": "bvakfnm1d9",
+  "modified": "2026-02-27 05:56:42.931869",
+  "name": "MI-bvakfnm1d9-07",
+  "part_number": "MAN-ABC-PAR-01"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Manufacturer Item",
+  "gtin": "78012956",
+  "item_code": "Amoxicillin 250 mg",
+  "manufacturer": "bvakfnm1d9",
+  "modified": "2026-02-27 05:57:17.779922",
+  "name": "MI-bvakfnm1d9-08",
+  "part_number": "Amoxicillin 250 mg"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Manufacturer Item",
+  "gtin": "456890",
+  "item_code": "Paracetamol 500 mg",
+  "manufacturer": "MAN-05-Al Hayat Labs",
+  "modified": "2026-02-27 05:59:59.653795",
+  "name": "MI-MAN-05-Al Hayat Labs-09",
+  "part_number": "Paracetamol 500 mg"
+ }
+]

@@ -1,0 +1,64 @@
+[
+ {
+  "agency_item": [
+   {
+    "item_code": "Paracetamol 500 mg",
+    "lead_time_days": 5,
+    "min_order_qty": 100,
+    "parent": "AG-01-MediSupply Distributors",
+    "parentfield": "agency_item",
+    "parenttype": "Agency"
+   },
+   {
+    "item_code": "Amoxicillin 250 mg",
+    "lead_time_days": 7,
+    "min_order_qty": 200,
+    "parent": "AG-01-MediSupply Distributors",
+    "parentfield": "agency_item",
+    "parenttype": "Agency"
+   }
+  ],
+  "agency_name": "MediSupply Distributors",
+  "docstatus": 0,
+  "doctype": "Agency",
+  "is_active": 1,
+  "modified": "2026-02-26 16:39:51.322145",
+  "name": "AG-01-MediSupply Distributors",
+  "primary_contact": "Aziz",
+  "supplier": "MediSupply Distributors",
+  "territory": "United Arab Emirates"
+ },
+ {
+  "agency_item": [
+   {
+    "item_code": "Ibuprofen 400mg",
+    "lead_time_days": 4,
+    "min_order_qty": 150,
+    "parent": "AG-02-HealthSource Traders",
+    "parentfield": "agency_item",
+    "parenttype": "Agency"
+   }
+  ],
+  "agency_name": "HealthSource Traders",
+  "docstatus": 0,
+  "doctype": "Agency",
+  "is_active": 1,
+  "modified": "2026-02-26 16:17:00.783882",
+  "name": "AG-02-HealthSource Traders",
+  "primary_contact": "Shahin",
+  "supplier": null,
+  "territory": "United Arab Emirates"
+ },
+ {
+  "agency_item": [],
+  "agency_name": "Pharmate Distributors",
+  "docstatus": 0,
+  "doctype": "Agency",
+  "is_active": 0,
+  "modified": "2026-02-27 05:45:55.470418",
+  "name": "AG-04-Pharmate Distributors",
+  "primary_contact": "Sara",
+  "supplier": "Pharmate Distributors",
+  "territory": "United Arab Emirates"
+ }
+]
