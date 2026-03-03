@@ -144,6 +144,11 @@ app_license = "mit"
 # 		"on_trash": "method"
 # 	}
 # }
+doc_events = {
+    "Sales Order": {
+        "before_save": "task.doc_events.sales_order.apply_dynamic_discount"
+    }
+}
 
 # Scheduled Tasks
 # ---------------
